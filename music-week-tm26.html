@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Music Week Recap</title>
+    <style>
+        :root {
+            --text: #1f2328;
+            --text-muted: #6b7280;
+            --line: #e8eaed;
+            --accent: #E3836D;
+            --brand: #DE846C;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        html { -webkit-text-size-adjust: 100%; }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, Tahoma, Geneva, Verdana, sans-serif;
+            background: #fff;
+            color: var(--text);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .wrap { max-width: 980px; margin: 0 auto; padding: 0 32px; }
+
+        /* Top bar */
+        .topbar {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 20px 0;
+            border-bottom: 1px solid var(--line);
+        }
+        .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+        .brand-icon {
+            width: 28px; height: 28px; border-radius: 7px;
+            background: var(--brand);
+            display: flex; align-items: center; justify-content: center;
+        }
+        .brand-name { font-size: 15px; font-weight: 600; letter-spacing: -0.01em; }
+        .topbar a.back {
+            font-size: 13px; color: var(--text-muted); text-decoration: none;
+            transition: color 0.2s;
+        }
+        .topbar a.back:hover { color: var(--accent); }
+
+        /* Post header */
+        .post-head { padding: 56px 0 36px; max-width: 640px; }
+        .post-meta { font-size: 13px; color: var(--text-muted); margin-bottom: 10px; }
+        .post-title { font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; }
+        .post-dek { font-size: 16px; line-height: 1.55; color: var(--text-muted); margin-top: 10px; }
+
+        /* Entries */
+        .entry {
+            max-width: 680px;
+            padding: 32px 0;
+            border-top: 1px solid var(--line);
+        }
+        .entry h2 { font-size: 17px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; }
+        .entry .artist { font-size: 13px; color: var(--text-muted); margin: 2px 0 12px; }
+        .entry p { font-size: 15px; line-height: 1.65; color: #33383f; }
+        .entry p + p { margin-top: 12px; }
+        .entry a { color: var(--accent); text-decoration: none; font-weight: 500; }
+        .entry a:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+        .embed { margin-top: 18px; }
+        .embed iframe { display: block; width: 100%; border: 0; border-radius: 12px; }
+        .embed .fallback { font-size: 12px; margin-top: 8px; }
+        .embed .fallback a { color: var(--text-muted); font-weight: 400; }
+        .embed .fallback a:hover { color: var(--accent); }
+
+        /* Footer */
+        .foot { border-top: 1px solid var(--line); padding: 28px 0 56px; }
+        .foot a { font-size: 13px; color: var(--text-muted); text-decoration: none; transition: color 0.2s; }
+        .foot a:hover { color: var(--accent); }
+
+        a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+        @media (max-width: 760px) {
+            .wrap { padding: 0 20px; }
+            .post-head { padding: 36px 0 24px; }
+            .post-title { font-size: 25px; }
+            .entry { padding: 26px 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+
+        <header class="topbar">
+            <a class="brand" href="https://www.treymcmillon.com/music-week/archive">
+                <span class="brand-icon">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18V5l12-2v13"></path>
+                        <circle cx="6" cy="18" r="3"></circle>
+                        <circle cx="18" cy="16" r="3"></circle>
+                    </svg>
+                </span>
+                <span class="brand-name">Music Week</span>
+            </a>
+            <a class="back" href="https://www.treymcmillon.com/music-week/archive">Archive</a>
+        </header>
+
+        <main>
+            <div class="post-head">
+                <p class="post-meta">December 2026</p>
+                <h1 class="post-title">2026 Music Week Recap</h1>
+                <p class="post-dek">Five albums that defined my 2026.</p>
+            </div>
+
+            <!-- ===== 1. Slayyyter ===== -->
+            <section class="entry">
+                <div>
+                    <h2>WOR$T GIRL IN AMERICA</h2>
+                    <p class="artist">Slayyyter</p>
+                    <p>Another W for Slayyyter. Easily my fave album of 2026. Truly a breakout year for her and I’m not going to pretend to understand how or why now was the time. But there’s something raw about the electropop, industrial, veering into metal (?) maximalist genre blend she’s formed on this album. I could have picked any song from this album to put on my playlist this year - and almost picked 2 - but opted for a different track from the companion album: wor$t man in america. We saw her live at All Things Go. I have a hat with the album title. It's me, I’m the worst girl in America.</p>
+                </div>
+                <div class="embed">
+                    <iframe data-testid="embed-iframe" title="WOR$T GIRL IN AMERICA by Slayyyter on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/album/5siV9C6eK0NpAqER2FfCVA?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <p class="fallback"><a href="https://open.spotify.com/album/5siV9C6eK0NpAqER2FfCVA" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>
+                </div>
+            </section>
+
+            <!-- ===== 2. underscores ===== -->
+            <section class="entry">
+                <div>
+                    <h2>U</h2>
+                    <p class="artist">underscores</p>
+                    <p>Shoutout to Frank for this rec - it immediately got put in heavy rotation for me. Another hyperpop situation, but in like a weirder way than Slayyyter. Underscores also played ATG (she played early in the day and we missed her 😫), but she just kinda floats around stage and chain smokes cigs while performing lol. U is like a calm, more minimal, and maybe slightly introspective approach to a dubstep album. If you asked me to assign this album a design style, first I’d say, “weird question,” then I’d say, “<a href="https://www.google.com/search?q=frutiger+aero&amp;udm=2" target="_blank" rel="noopener noreferrer">frutiger aero</a>.”</p>
+                </div>
+                <div class="embed">
+                    <iframe data-testid="embed-iframe" title="U by underscores on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/album/1qSS0T6Ffrb3rFVpizzOuk?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <p class="fallback"><a href="https://open.spotify.com/album/1qSS0T6Ffrb3rFVpizzOuk" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>
+                </div>
+            </section>
+
+            <!-- ===== 3. Rhye ===== -->
+            <section class="entry">
+                <div>
+                    <h2>JOY II</h2>
+                    <p class="artist">Rhye</p>
+                    <p>I’ve been a longtime fan of Rhye - I discovered him circa 2012 and for probably 10 of the 14 years since then I thought the singer was a woman (real name Mike Milosh, is not). Anna &amp; I saw him in Alexandria in March and, unfortunately, I couldn’t stand his personality. His music is sultry, somber, and sexy - but he was none of those. He tried to be a stand-up comedian and awkwardly connect with the crowd. The mysterious woman, then man, I had envisioned for over a decade crumbled before my eyes. Anyway, I’ve separated the art from the artist and this album is another banger.</p>
+                </div>
+                <div class="embed">
+                    <iframe data-testid="embed-iframe" title="JOY II by Rhye on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/album/2AygyUWRx6cWaHN3sz2mI6?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <p class="fallback"><a href="https://open.spotify.com/album/2AygyUWRx6cWaHN3sz2mI6" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>
+                </div>
+            </section>
+
+            <!-- ===== 4. Girlfriend, Wife ===== -->
+            <section class="entry">
+                <div>
+                    <h2>God Made Me A Star</h2>
+                    <p class="artist">Girlfriend, Wife</p>
+                    <p>This is not a joke - I got put on to Girlfriend, Wife by a <a href="https://www.instagram.com/indiecharliebrown/" target="_blank" rel="noopener noreferrer">Snoopy meme account</a>. I don’t know if the account owner is connected to the duo in some way, or just a big fan, but @IndieCharlieBrown was really pushing G,W (they seemingly formed late 2025). IYKYK, but the group is made up of, previous Music Week inductee, Kacy Hill and her pal Tessa DeNicola. Their instrumentals are mellow, their lyrics irreverent, and they play characters seemingly detached from all of it. Reading between the lines, they’re not and they’re actually having a blast hanging out and jamming together.</p>
+                </div>
+                <div class="embed">
+                    <iframe data-testid="embed-iframe" title="God Made Me A Star by Girlfriend, Wife on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/album/3of0Vme1gW9RXOvoPSq6qt?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <p class="fallback"><a href="https://open.spotify.com/album/3of0Vme1gW9RXOvoPSq6qt" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>
+                </div>
+            </section>
+
+            <!-- ===== 5. Ken Carson ===== -->
+            <section class="entry">
+                <div>
+                    <h2>xperiment</h2>
+                    <p class="artist">Ken Carson</p>
+                    <p>This is my dummy boi music pick of the year. Ken’s tapped the usual mic-clipping suspects as features: Playboi Carti (whose label Ken’s signed to), Lil Uzi, Young Thug, etc. It doesn’t really slow down at any point either, the synths keep rolling, the bass rattles your noggin, and he just kinda doesn’t shut up over the course of like 20 tracks. This is a great album for the car on the way to a party (windows down obvs) or when you're pissed at a contractor (which definitely never happens to me) or Music Week (rn).</p>
+                </div>
+                <div class="embed">
+                    <iframe data-testid="embed-iframe" title="xperiment by Ken Carson on Spotify" style="border-radius:12px" src="https://open.spotify.com/embed/album/0EOwIqfcx025yJLSIpcNi9?utm_source=generator" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    <p class="fallback"><a href="https://open.spotify.com/album/0EOwIqfcx025yJLSIpcNi9" target="_blank" rel="noopener noreferrer">Listen on Spotify</a></p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="foot">
+            <a href="https://www.treymcmillon.com/music-week/archive">Back to the archive</a>
+        </footer>
+    </div>
+</body>
+</html>
