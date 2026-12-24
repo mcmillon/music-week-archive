@@ -5369,7 +5369,8 @@ document.getElementById('tracks').innerHTML = html;
             // Hardcoded artwork for special albums
             const artworkMap = {
                 'Diamond Jubilee': 'diamond_jubilee.jpg',
-                'YANDHI (leaks)': 'yandhi_leaks.jpg'
+                'YANDHI (leaks)': 'yandhi_leaks.jpg',
+				'The Grey Album': 'the_grey_album.jpg'
             };
             
             // Use album ID for artwork (or hardcoded filename for special albums)
@@ -5392,7 +5393,8 @@ document.getElementById('tracks').innerHTML = html;
             // Hardcoded YouTube links for special albums
             const youtubeLinks = {
                 'Diamond Jubilee': 'https://www.youtube.com/watch?v=_LJi5na897Y',
-                'YANDHI (leaks)': 'https://www.youtube.com/watch?v=KWSIkBS8ASc'
+                'YANDHI (leaks)': 'https://www.youtube.com/watch?v=KWSIkBS8ASc',
+				'The Grey Album': 'https://www.youtube.com/watch?v=X-iA7AyFlU0'
             };
             
             let linkUrl = youtubeLinks[albumName] || (data.albumId ? 'https://open.spotify.com/album/' + data.albumId : '');
