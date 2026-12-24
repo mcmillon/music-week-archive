@@ -6185,7 +6185,8 @@ if (yearList.length >= 2) {
     const secondLastYear = parseInt(yearList[yearList.length - 2]);
     
     // Show flame if they've contributed in 2 consecutive years (most recent and prior)
-    isConsecutive = (lastYear - secondLastYear) === 1;
+    const latestYear = parseInt(sortedOverlapYears[0]);
+isConsecutive = lastYear === latestYear && secondLastYear === latestYear - 1;
 }
         
         const artistCounts = globalData.contributorTopArtists[name] || {};
