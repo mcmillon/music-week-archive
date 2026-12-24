@@ -2566,7 +2566,7 @@ tr {
     </div>
     <div style="flex: 1;">
         <h1 style="margin: 0; line-height: 1.2;">Music Week Archive</h1>
-        <p style="margin: 4px 0 0 0; font-size: 14px; color: #757575;">2018 – 2025</p>
+        <p style="margin: 4px 0 0 0; font-size: 14px; color: #757575;">2018 – 2026</p>
     </div>
 </div>
         
@@ -6045,7 +6045,7 @@ function formatYearsActive(yearList) {
     if (!yearList) return 'N/A';
     
     const years = yearList.split(', ');
-    const allYears = ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'];
+    const allYears = ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'];
     
     // Check if contributor has been active in all years
     const isAllYears = allYears.every(year => years.includes(year));
@@ -6176,7 +6176,7 @@ function formatYearsActive(yearList) {
     ${sortedContributors.map(({ name, count, firstName, lastName }) => {
 const years = globalData.contributorYears[name] || {};
 const yearList = Object.keys(years).sort((a, b) => a - b); // Sort ascending to find first year
-const allYears = ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'];
+const allYears = ['2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026'];
 
 // Check if contributor is on a streak (2 consecutive years: most recent year and prior year)
 let isConsecutive = false;
